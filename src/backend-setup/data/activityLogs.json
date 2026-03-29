@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1774801688890,
+    "user": "Admin-2",
+    "action": "ACCOUNT_CREATED_FROM_PREREG",
+    "meta": {
+      "pre_reg_id": "2",
+      "reference_id": "PRE-2026-GWBEC884",
+      "student_id": "2026-000006",
+      "student_name": "shawn mina",
+      "username": "shawn.mina849",
+      "course": "BSIT"
+    },
+    "ts": "2026-03-29T16:28:08.890Z"
+  },
+  {
+    "id": 1774801678125,
+    "user": "Cashier-5",
+    "action": "PAYMENT_VERIFIED",
+    "meta": {
+      "pre_reg_id": "2",
+      "reference_id": "PRE-2026-GWBEC884",
+      "applicant": "shawn mina",
+      "remarks": ""
+    },
+    "ts": "2026-03-29T16:27:58.125Z"
+  },
+  {
+    "id": 1774801649210,
+    "user": "Cashier-5",
+    "action": "PAYMENT_REJECTED",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-6YH7AU8Q",
+      "applicant": "shawn mina",
+      "remarks": "Payment receipt invalid"
+    },
+    "ts": "2026-03-29T16:27:29.210Z"
+  },
+  {
+    "id": 1774801627745,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-GWBEC884",
+      "name": "shawn mina",
+      "email": "haisdhasidh",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T16:27:07.745Z"
+  },
+  {
+    "id": 1774801604010,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-6YH7AU8Q",
+      "name": "shawn mina",
+      "email": "hsdiaha0isdhd102938",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T16:26:44.010Z"
+  },
+  {
+    "id": 1774801160189,
+    "user": "Admin-2",
+    "action": "ACCOUNT_CREATED_FROM_PREREG",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-6D5RTN5B",
+      "student_id": "2026-000006",
+      "student_name": "shawn mina",
+      "username": "shawn.mina921",
+      "course": "BSIT"
+    },
+    "ts": "2026-03-29T16:19:20.189Z"
+  },
+  {
+    "id": 1774801099416,
+    "user": "Cashier-5",
+    "action": "PAYMENT_VERIFIED",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-6D5RTN5B",
+      "applicant": "shawn mina",
+      "remarks": ""
+    },
+    "ts": "2026-03-29T16:18:19.416Z"
+  },
+  {
+    "id": 1774801090581,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-6D5RTN5B",
+      "name": "shawn mina",
+      "email": "shsaidhaish",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T16:18:10.581Z"
+  },
+  {
+    "id": 1774800942754,
+    "user": "Cashier-5",
+    "action": "PAYMENT_VERIFIED",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-KW99X69Q",
+      "applicant": "SHAWN MINA",
+      "remarks": ""
+    },
+    "ts": "2026-03-29T16:15:42.754Z"
+  },
+  {
+    "id": 1774800917455,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-KW99X69Q",
+      "name": "SHAWN MINA",
+      "email": "AISDHISAH",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T16:15:17.455Z"
+  },
+  {
+    "id": 1774800658420,
+    "user": "Cashier-5",
+    "action": "PAYMENT_VERIFIED",
+    "meta": {
+      "pre_reg_id": "2",
+      "reference_id": "PRE-2026-53Z5ADDW",
+      "applicant": "jaskdj jkasjdkasj",
+      "remarks": ""
+    },
+    "ts": "2026-03-29T16:10:58.420Z"
+  },
+  {
+    "id": 1774800013381,
+    "user": "Admin-2",
+    "action": "ACCOUNT_CREATED_FROM_PREREG",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-2KQS97KG",
+      "student_id": "2026-000006",
+      "student_name": "SHAWN MINA",
+      "username": "shawn.mina910",
+      "course": "BSIT"
+    },
+    "ts": "2026-03-29T16:00:13.381Z"
+  },
+  {
+    "id": 1774799686402,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-53Z5ADDW",
+      "name": "jaskdj jkasjdkasj",
+      "email": "jaksdjdk",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T15:54:46.402Z"
+  },
+  {
+    "id": 1774799230440,
+    "user": "Cashier-5",
+    "action": "PAYMENT_VERIFIED",
+    "meta": {
+      "pre_reg_id": "1",
+      "reference_id": "PRE-2026-2KQS97KG",
+      "applicant": "SHAWN MINA",
+      "remarks": ""
+    },
+    "ts": "2026-03-29T15:47:10.440Z"
+  },
+  {
+    "id": 1774799214336,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-2KQS97KG",
+      "name": "SHAWN MINA",
+      "email": "HJSAHDASUDH",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T15:46:54.336Z"
+  },
+  {
+    "id": 1774799153550,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-CJC88GYT",
+      "name": "SHAWN MINA",
+      "email": "ASDADASSASAS",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T15:45:53.550Z"
+  },
+  {
+    "id": 1774799137910,
+    "user": "Student",
+    "action": "PRE_REGISTRATION_SUBMITTED",
+    "meta": {
+      "reference_id": "PRE-2026-EVTKDRK5",
+      "name": "SHAWN MINA",
+      "email": "ASDADASSASAS",
+      "course": "BSIT",
+      "admission_type": "New",
+      "status": "Payment Submitted",
+      "has_receipt": true
+    },
+    "ts": "2026-03-29T15:45:37.910Z"
+  }
+]
